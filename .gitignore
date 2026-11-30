@@ -1,0 +1,32 @@
+# Credenciais
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+erro_carga.txt
+
+# Dados locais
+dados/dados_brutos/*
+dados/dados_tratados/*
+!dados/dados_tratados/.gitkeep
